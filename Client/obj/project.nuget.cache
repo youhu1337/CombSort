@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "lYdYY1qwMqE=",
+  "success": true,
+  "projectFilePath": "/home/admin1/CombSort/Client/CombSort.ConsoleClient.csproj",
+  "expectedPackageFiles": [
+    "/home/admin1/.nuget/packages/system.net.http.json/8.0.0/system.net.http.json.8.0.0.nupkg.sha512",
+    "/home/admin1/.nuget/packages/system.text.encodings.web/8.0.0/system.text.encodings.web.8.0.0.nupkg.sha512",
+    "/home/admin1/.nuget/packages/system.text.json/8.0.0/system.text.json.8.0.0.nupkg.sha512",
+    "/home/admin1/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.26/microsoft.netcore.app.host.linux-x64.8.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}
